@@ -14,7 +14,7 @@ The size algorithm to use when sizing a Pokemon. All available algorithms are av
 
 `permissions`
 
-The permissions levels needed to run the commands in the mod. See more at the [Permissions](https://github.com/Cudzer/cobblemonsizevariation/wiki/Commands#permissions) section.
+The permissions levels needed to run the commands in the mod. See more in the [Permissions](https://github.com/Cudzer/cobblemonsizevariation/wiki/Commands#permissions) section.
 
 `biasSizeTowardAverage`
 
