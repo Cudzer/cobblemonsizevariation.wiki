@@ -1,8 +1,7 @@
 **Note: This feature requires the mod to be installed on the client**
 
-There is a size category shown in the Cobblemon 
+There is a size category shown in the Cobblemon Party and PC screens. This will show just above the UI render of the Cobblemon. There are different definitions for the basic and gen9 sizers. The "basic" sizer default size categories that are defined are as follows:
 
-Party and PC screens. This will show just above the UI render of the Cobblemon. There are different definitions for the basic and gen9 sizers. The "basic" sizer default size categories that are defined are as follows:
 ***
 Name | Size Range | Color
 -- | -- | --
