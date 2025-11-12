@@ -3,6 +3,8 @@ There are currently 2 different method of sizing available in the mod:
 - Basic
 - Gen9
 
+Any of the values in these sizers can be changed to whatever suits your needs. The only constraints are that there must be **at least 1 size defined** in the list and any defined sizes must **fall within the minimum and maximum values** defined for the sizer.
+
 ## Basic sizing
 This sizer will simply take a random value between the minimum and maximum size modifiers and sets that value to the scale of the Cobblemon.
 
