@@ -5,7 +5,7 @@ These items fall under 2 categories:
  * Addition: The item will add or subtract a value to the current size of the Pokemon
 
 
-By default there are no crafting recipes enabled for these items. There is a [configuration](https://github.com/Cudzer/cobblemonsizevariation/wiki/Configuration) field available to enable the recipes if you so wish. The reasoning for this is that, server owners would have full control over whether or not their players can manually edit the size of their Pokemon.
+By default there are no crafting recipes enabled for these items. There is a [configuration](https://github.com/Cudzer/cobblemonsizevariation/wiki/Configuration) field available to enable the recipes if you so wish. The reasoning for this is that server owners would have full control over whether or not their players can manually edit the size of their Pokemon.
 
 ## Set Size Items
 
