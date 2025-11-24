@@ -7,4 +7,4 @@ The current ways a size will be applied to a Pokemon are:
 - Natural Spawning
 - Fossil Resurrection
 - Starter Chosen 
-- Poke Snack Spawning
+- Poke Snack Spawning (As of version 1.4)
