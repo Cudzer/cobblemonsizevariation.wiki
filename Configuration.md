@@ -8,6 +8,14 @@ This controls how often a Pokemon will change size when spawning. The default va
 
 This field prevents a Pokemon from mounting on a shoulder when the scale of the Pokemon is larger than the specified value. This defaults to 1.5x scale. This is available to prevent very large Pokemon from being on shoulders because it is quite strange looking.
 
+`preventRidingMinSize`
+
+The minimum size that you can ride a Pokemon. Default value is 0.3. You get set this to below the min sizing value and it will never be applied
+
+`preventRidingMaxSize`
+
+The maximum size that you can ride a Pokemon. Default value is 1.8. You get set this to above the max sizing value and it will never be applied
+
 `sizeAlgorithm`
 
 The size algorithm to use when sizing a Pokemon. All available algorithms are available in the sizes/ directory.
